@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --color-primary: #034806;
+  --color-secondary: #c67502;
+  --color-accent: #d18a00;
+  --color-light-accent: #e9f1de;
+  --color-background: #faf9f4;
+  --color-surface: #ffffff;
+  --color-text-primary: #1e2d27;
+  --color-text-secondary: #6b7280;
+  --color-border: #dce3d7;
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-light-accent: var(--color-light-accent);
+  --color-background: var(--color-background);
+  --color-surface: var(--color-surface);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-border: var(--color-border);
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: "Courier New", monospace;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+html {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: Arial, Helvetica, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100%;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+::selection {
+  background-color: var(--color-light-accent);
+  color: var(--color-primary);
+}
